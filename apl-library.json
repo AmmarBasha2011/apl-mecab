@@ -1,0 +1,20 @@
+{
+  "name": "mecab",
+  "package": "mecab",
+  "version": "1.0.0",
+  "title": "مكتبة mecab — مكتبة MeCab للغة APL للغة APL",
+  "description": "مكتبة MeCab للغة APL. كلمات عربية للغة APL تلف حزمة MeCab.",
+  "entry": "mecab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mecab"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mecab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mecab"
+}
